@@ -24,6 +24,9 @@
     <quickStartSecurity userName="admin" userPassword="admin" />
     <mpMetrics authentication="false" />
 
+    <!-- workaround for DB2/MQ certificate error in dev cluster until it is fixed -->
+    <ssl id="defaultSSLConfig" trustDefaultCerts="true" /> 
+
     <variable name="default.http.port" defaultValue="9080"/>
     <variable name="default.https.port" defaultValue="9443"/>
 
